@@ -14,7 +14,8 @@ class Program
 
             JogoPedraPapelTesoura.CompararEscolhas(escolhaJogador, escolhaComputador);
             
-            Console.Write("Deseja continuar?... (s/N)");
+            Console.WriteLine("\n##############################");
+            Console.Write("Deseja continuar? (s/N) -> ");
             string? opcao = Console.ReadLine().ToUpper();
 
             if (opcao != "S")

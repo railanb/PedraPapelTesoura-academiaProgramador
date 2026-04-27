@@ -17,47 +17,47 @@ public static class JogoPedraPapelTesoura
         }
         else if (escolhaJogador == ESCOLHA_PEDRA)
         {
-            Console.Write("Pedra vs ");
+            Console.Write("=> Pedra vs ");
 
             if (escolhaComputador == ESCOLHA_PAPEL)
             {
-                Console.WriteLine("Papel");
-                Console.WriteLine("O Computador Venceu!");
+                Console.WriteLine("=> Papel");
+                Console.WriteLine("=> O Computador Venceu!");
             }
             else if (escolhaComputador == ESCOLHA_TESOURA)
             {
-                Console.WriteLine("Tesoura");
-                Console.WriteLine("Você Venceu!");
+                Console.WriteLine("=> Tesoura");
+                Console.WriteLine("=> Você Venceu!");
             }
         }
         else if (escolhaJogador == ESCOLHA_PAPEL)
         {
-            Console.Write("Papel vs ");
+            Console.Write("=> Papel vs ");
 
             if (escolhaComputador == ESCOLHA_TESOURA)
             {
-                Console.WriteLine("Tesoura");
-                Console.WriteLine("O Computador Venceu!");
+                Console.WriteLine("=> Tesoura");
+                Console.WriteLine("=> O Computador Venceu!");
             }
             else if (escolhaComputador == ESCOLHA_PEDRA)
             {
-                Console.WriteLine("Pedra");
-                Console.WriteLine("Você Venceu!");
+                Console.WriteLine("=> Pedra");
+                Console.WriteLine("=> Você Venceu!");
             }
         }
         else if (escolhaJogador == ESCOLHA_TESOURA)
         {
-            Console.Write("Tesoura vs ");
+            Console.Write("=> Tesoura vs ");
 
             if (escolhaComputador == ESCOLHA_PAPEL)
             {
-                Console.WriteLine("Papel");
-                Console.WriteLine("O Computador Venceu!");
+                Console.WriteLine("=> Papel");
+                Console.WriteLine("=> O Computador Venceu!");
             }
             else if (escolhaComputador == ESCOLHA_PEDRA)
             {
-                Console.WriteLine("Pedra");
-                Console.WriteLine("Você Venceu!");
+                Console.WriteLine("=> Pedra");
+                Console.WriteLine("=> Você Venceu!");
             }
         }
     }
